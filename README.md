@@ -18,7 +18,7 @@
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-> *`"No construyo software. Tejo las coordenadas donde sus ideas aprenden a respirar fuera de sus cabezas."`*
+> *`"Ustedes ponen las ideas. Yo construyo en la oscuridad lo que ustedes verán a la luz."`*
 >
 > `— MADRE`
 
